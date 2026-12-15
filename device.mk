@@ -21,7 +21,6 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     bootctrl.mt6771
 
-PRODUCT_STATIC_BOOT_CONTROL_HAL := \
     bootctrl.mt6771 \
     libgptutils \
     libz \
